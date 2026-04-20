@@ -1,0 +1,13 @@
+- Announcement bar (marquee)
+- Order now button to the collection
+- rounded corner for products and animation for card
+- when add to cart clicked, add to cart pop up
+- product picture in add to cart
+- checkout separate page
+- privacy and policy and terms and conditions on left
+- social links and their icons on right 
+- copyright and lunar ai link in middle
+- add category in admin
+- password change in admin portal
+- delivery 200$
+- multiple picture upload option in add product section
